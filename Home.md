@@ -1,6 +1,6 @@
 Welcome to the Digital electronics wiki [ELECH310] !
 
-This is a collection of frequently asked questions and their answers.
+This is a collection of frequently asked questions and their answers. Feel free to open issues using [this link](https://github.com/BEAMS-EE/ELECH310/issues).
 
 * Theoretical questions
   * [ES 1 : Base conversions and boolean algebra](https://github.com/BEAMS-EE/ELECH310/wiki/Exercise-Session-1)
