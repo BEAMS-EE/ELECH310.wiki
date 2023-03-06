@@ -11,7 +11,7 @@ This is a collection of frequently asked questions and their answers.
   * [Exercise Session 6]()
 
 * Labs
-  * [Checklist] 
+  * [Checklist]()
   * [Lab 1]()
   * [Lab 2]()
   * [Lab 3]()
