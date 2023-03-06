@@ -42,3 +42,4 @@ You probably have one or two of those problems:
 * your ADC is not properly configured: Check the Input Range of your ADC, and check that it is set to Vssa to Vdda so that you use the full
 range of value computable by the ADC;
 * you are using `ADC_GetResult16()`, instead of `ADC_GetResult32()` as stated in the datasheet when the ADC is configured with 16 bits precision.
+
