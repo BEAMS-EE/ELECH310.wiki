@@ -26,7 +26,7 @@ Everything it explained in the _datasheet_ of the _timer_ component in the secti
 
 Please have a look to this (from the _datasheet_) : 
 
-<img src = "images/Lab2_FF_vs_UDB.PNG" alt = "Lab2_FF_vs_UDB" width = "600">
+<img src = "images/Lab2_FF_vs_UDB.jpeg" alt = "Lab2_FF_vs_UDB" width = "600">
 
 ---
 
