@@ -12,6 +12,7 @@ This is a collection of frequently asked questions and their answers. Feel free 
 
 * Labs
   * [Checklist](https://github.com/BEAMS-EE/ELECH310/wiki/Checklist)
+  * [General bugs with the PSoC](https://github.com/BEAMS-EE/ELECH310/wiki/General-bugs-with-the-PSoC)
   * [Lab 1 : Introduction, display, ADC](https://github.com/BEAMS-EE/ELECH310/wiki/Lab-1)
   * [Lab 2 : Timers, interrupts and DAC](https://github.com/BEAMS-EE/ELECH310/wiki/Lab-2)
   * [Lab 3 : PWM and UART](https://github.com/BEAMS-EE/ELECH310/wiki/Lab-3)
