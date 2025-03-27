@@ -2,7 +2,7 @@
 
 ## How is the register *period* related to the period of my Timer ?
 
-Register *period* is **dimensionless**. It defines the period of the timer as a number of clock ticks of the clock driving the timer component. Therefore, we can link the value of register *period* $n$ with the desired timer period $T_{timer}$ as follows : $$ T_{timer}=n\cdot T_{CLK}$$
+Register *period* is **dimensionless**. It defines the period of the timer as a number of clock ticks of the clock driving the timer component. Therefore, we can link the value of register *period* $n$ with the desired timer period $T_{timer}$ as follows : $ T_{timer}=n\cdot T_{CLK}$
 
 ## I cannot get proper period in my Timer, it is too small.
 
