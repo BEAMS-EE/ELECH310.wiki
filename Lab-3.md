@@ -26,7 +26,7 @@ This could be due to multiple errors :
 <img src = "images/Lab3_UART_device_manager.jpeg" alt = "images/Lab3_UART_device_manager.jpeg" width = "300">\
 The assigned COM here is COM4, but could be different from yours. It's easy to check: it should disappear/reappear when you unplug/replug the $\mu$-USB.
 - Wrong COM or baudrate in Termite settings : check all parameters have been properly set in Termite settings. The COM should be the same as in device manager, i.e., COM10 should be changed to COM7 in our case.\
-<img src = "images/Lab3_Termite_settings.jpeg" alt = "images/Lab3_Termite_settings.jpeg" width = "500">
+<img src = "images/Lab3_Termite_settings.jpeg" alt = "images/Lab3_Termite_settings.jpeg" width = "500">\
 - Wrong TX/RX connection : make sure the converter's TX line is connected to the PSoC's RX line (and vice versa). Must be consistent with the pin on the *TopDesign* as well.\
 <img src = "images/Lab3_UART_cross_link.jpeg" alt = "images/Lab3_UART_cross_link.jpeg" width = "600">
 
